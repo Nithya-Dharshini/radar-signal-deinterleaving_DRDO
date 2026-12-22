@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+desktop.ini
+results/*
+!results/.gitkeep
+# large generated datasets
+data/radar_pulse_*.csv
+data/random_interleaved1.csv
