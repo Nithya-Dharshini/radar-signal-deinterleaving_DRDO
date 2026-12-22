@@ -24,4 +24,4 @@ Large datasets are not committed. These generators write them into `data/`. Runn
 - `data_generation/multi_noise.py` -> `radar_pulse_schedule_all_noise.csv`
 - `data_generation/mixed_signal_types.py` -> `random_interleaved1.csv`
 
-`hdbscan_80signals.py` and `hdbscan_tuned.py` need `radar_pulse_schedule_with_gaussian_noise10signals.csv`, which has no generator script here.
+`hdbscan_80signals.py` and `hdbscan_tuned.py` use `data/radar_pulse_schedule_with_gaussian_noise10signals.csv`. This large file is included because no generator script for it is available here.
