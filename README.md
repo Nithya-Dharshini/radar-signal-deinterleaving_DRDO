@@ -1,7 +1,6 @@
 # Real-Time Signal Deinterleaving Using Clustering
 
 ## Table of Contents
-- [Demo](#demo)
 - [Overview](#overview)
 - [Motivation & Goal](#motivation--goal)
 - [Technical Aspect](#technical-aspect)
